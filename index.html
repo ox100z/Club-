@@ -5,12 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>نادي الكتابة الأكاديمية | Academic Writing Club — wrclubsa.com</title>
 
-    <!-- Google Fonts: Amiri (Classic Editorial Serif) & Tajawal (Clean Modern Arabic) -->
+    <!-- Google Fonts: IBM Plex Sans Arabic -->
     <link rel="icon" type="image/jpeg" href="images/logo.jpeg">
     <link rel="apple-touch-icon" href="images/logo.jpeg">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:wght@500;600;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
@@ -21,8 +21,8 @@
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['"Tajawal"', 'sans-serif'],
-                        serif: ['"Amiri"', '"Playfair Display"', 'serif'],
+                        sans: ['"IBM Plex Sans Arabic"', 'sans-serif'],
+                        serif: ['"IBM Plex Sans Arabic"', 'sans-serif'],
                     },
                     colors: {
                         forest: {
@@ -57,6 +57,10 @@
     </script>
 
     <style>
+        html {
+            font-size: 15px;
+        }
+
         body {
             background-color: #EEF8F2;
             color: #1E2A33;
@@ -296,7 +300,7 @@
                         <!-- Inner Medallion -->
                         <circle cx="100" cy="100" r="60" fill="#2A5E4C" stroke="#B89F68" stroke-width="2.5" />
                         <!-- Curved Text Along Ring -->
-                        <text fill="#2A5E4C" font-size="13.5" font-weight="700" font-family="Tajawal, sans-serif">
+                        <text fill="#2A5E4C" font-size="13.5" font-weight="700" font-family="'IBM Plex Sans Arabic', sans-serif">
                             <textPath href="#topCrestCircle" startOffset="50%" text-anchor="middle">
                                 الجودة  •  التميز  •  الانتماء  •  الأصالة
                             </textPath>
@@ -870,7 +874,7 @@
                             </defs>
                             <circle cx="90" cy="90" r="84" fill="#FFFFFF" stroke="${member.ringColor}" stroke-width="3" />
                             <circle cx="90" cy="90" r="78" fill="none" stroke="#B89F68" stroke-width="1" stroke-dasharray="2 2" />
-                            <text fill="${member.ringColor}" font-size="11.5" font-weight="700" font-family="Tajawal, sans-serif">
+                            <text fill="${member.ringColor}" font-size="11.5" font-weight="700" font-family="'IBM Plex Sans Arabic', sans-serif">
                                 <textPath href="#ring-${member.id}" startOffset="50%" text-anchor="middle">
                                     الجودة • التميز • الانتماء
                                 </textPath>
