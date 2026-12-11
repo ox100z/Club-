@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans: "IBM Plex Sans Arabic", "Cairo", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Amiri", serif;
+
+  --color-paper: #faf9f6;
+  --color-paper-dark: #12181f;
+  --color-paper-card: #ffffff;
+  --color-paper-card-dark: #1b232e;
+
+  --color-ink: #1e293b;
+  --color-ink-soft: #475569;
+  --color-ink-soft-dark: #94a3b8;
+
+  --color-brand: #0f766e;
+  --color-brand-soft: #14b8a6;
+  --color-brand-light: #ccfbf1;
+
+  --color-gold: #d97706;
+  --color-gold-soft: #fbbf24;
+  --color-gold-light: #fef3c7;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  @apply bg-paper text-ink dark:bg-paper-dark dark:text-paper antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.font-literary {
+  font-family: var(--font-serif);
+}
+
+::selection {
+  background: var(--color-brand-light);
+  color: var(--color-brand);
+}
+
+.dark ::selection {
+  background: var(--color-brand);
+  color: white;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 8px;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-fade-up {
+  animation: fade-up 0.5s ease-out both;
+}
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out both;
+}
+.animate-scale-in {
+  animation: scale-in 0.25s ease-out both;
+}
+
+.card-surface {
+  @apply bg-paper-card dark:bg-paper-card-dark border border-slate-200/80 dark:border-slate-700/60 rounded-2xl;
+}
+
+.btn-primary {
+  @apply inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-soft text-white font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 hover:shadow-lg hover:shadow-teal-600/20 active:scale-[0.98] disabled:opacity-50 disabled:pointer-events-none;
+}
+
+.btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 bg-transparent border-2 border-brand text-brand dark:text-brand-soft hover:bg-brand/5 font-semibold px-5 py-2.5 rounded-xl transition-all duration-200 active:scale-[0.98];
+}
+
+.input-field {
+  @apply w-full rounded-xl border border-slate-300 dark:border-slate-600 bg-white dark:bg-slate-800/60 px-4 py-2.5 text-sm outline-none transition-colors focus:border-brand focus:ring-2 focus:ring-brand/20 placeholder:text-slate-400;
+}
+
+.badge {
+  @apply inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 text-xs font-semibold;
+}
